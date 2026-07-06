@@ -152,7 +152,6 @@
 
 <script setup>
 import * as api from '@/api/product/attr'
-import { ElMessage } from 'element-plus'
 import { reactive } from 'vue'
 
 const emit = defineEmits(['refreshDataList'])

@@ -319,6 +319,7 @@ import { onMounted, reactive } from 'vue'
 import prodDetails from './components/prod-details.vue'
 
 const Data = reactive({
+  resourcesUrl: import.meta.env.VITE_APP_RESOURCES_URL,
   dataForm: {},
   selectedMenu: [],
   categoryList: [],

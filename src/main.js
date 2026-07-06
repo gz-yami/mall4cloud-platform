@@ -30,6 +30,9 @@ for (const [key, component] of Object.entries(
 app.use(setupI18n)
 // router
 app.use(router)
+// element-plus
+app.use(ElementPlus)
+
 // 状态管理
 setupStore(app)
 // 注册指令(directive)
@@ -39,9 +42,6 @@ setupDirective(app)
 app.component('SvgIcon', svgIcon)
 
 app.mount('#app')
-
-// element-plus
-app.use(ElementPlus)
 
 // 自定义moment（js时间组件）
 moment.locale('zh-cn', {
